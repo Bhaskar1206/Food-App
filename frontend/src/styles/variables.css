@@ -1,0 +1,26 @@
+/* Centralized theme variables. Uses system preference for dark mode. */
+:root{
+  --bg: #ffffff;
+  --card: #f7f7f8;
+  --text: #111827;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --input-bg: #ffffff;
+  --input-border: #e5e7eb;
+  --radius: 10px;
+  --shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg: #0b1220;
+    --card: #0f1724;
+    --text: #e6edf3;
+    --muted: #9aa6b2;
+    --accent: #66a6ff;
+    --input-bg: #0b1220;
+    --input-border: #1f2a37;
+    --radius: 10px;
+    --shadow: 0 8px 30px rgba(2,6,23,0.6);
+  }
+}
